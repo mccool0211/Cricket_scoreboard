@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cricket Scoreboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>Andy's Cricket Scoreboard </h1>
+        <p>Welcome to Andy's Cricket Scoreboard. Use the buttons below to score your match</p>
+    </div>
+    <div class="main">
+        <div class="scoreboard">
+            <h2 id="currentscore">Current Score:</h2>
+            <div class="score">
+                <h2 id="runs"></h2>
+                <h2>/</h2>
+                <h2 id="wicket"></h2>
+            </div>
+        </div>
+        <div class="update">
+            <button class="button" id="one" onclick="plusOne()">1 run</button>
+            <button class="button" id="two" onclick="plusTwo()">2 runs</button>
+            <button class="button" id="three" onclick="plusThree()">3 runs</button>
+            <button class="button" id="four" onclick="plusFour()">Boudary - 4 runs</button>
+            <button class="button" id="six" onclick="plusSix()">Boudary - 6 runs</button>
+            <button class="button" id="extra" onclick="plusOne()">Extra</button>
+            <button class="button" id="wicket" onclick="wicket_taken()">Wicket</button>
+            <button class="button" id="reset" onclick="reset()">Reset Scores</button>
+        </div>
+    </div>
+    <div class="footer">
+        <button class="button" id="end_first" onclick="closeFirstInnings()">End First Innings</button>
+        <button class="button" id="end_second" onclick="closeSecondInnings()">End Second Innings</button>
+        <button class="button" id="reset" onclick="reset()">Reset</button>
+        <div class="match_updates"></div>
+        <h3 class="innings-head" id="first_innings">First Innings Score:</h3>
+        <div class="innings_score">
+            <h3 id="first_innings_runs"></h3>
+            <h3>/</h3>
+            <h3 id="first_innings_wickets"></h3>
+        </div>
+        <h3 class="innings-head" id="second_innings">Second Innings Score:</h3>
+        <div class="innings_score">
+            <h3 id="second_innings_runs"></h3>
+            <h3>/</h3>
+            <h3 id="second_innings_wickets"></h3>
+        </div>
+    </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

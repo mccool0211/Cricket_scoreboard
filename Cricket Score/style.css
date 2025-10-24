@@ -1,0 +1,74 @@
+body {
+    /*background-image: url(image2.jpg);*/
+    background-color: #D2B48C;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Orbitron", sans-serif;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.main {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 60px;
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 5px 10px 10px 10px;
+    width: fit-content;
+    margin: 0px auto;
+    background-color: #b61643;
+}
+
+.scoreboard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 200%;
+}
+
+.update {
+    display: flex;
+    flex-direction: column;
+}
+
+.button {
+    width: 135px;
+    margin-top: 10px;
+    padding: 5px 3px;
+    border-radius: 10px;
+    border: 2px solid black;
+
+}
+
+.score {
+    display: flex;
+    flex-direction: row;
+    margin: 0px;
+}
+
+.footer {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.match-updates {
+    display: flex;
+    flex-direction: row;
+}
+
+.innings_score {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 0px;
+}
+
+.innings_head {
+    margin-bottom: 0px;
+}
